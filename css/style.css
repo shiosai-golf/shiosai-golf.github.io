@@ -119,5 +119,5 @@ button:disabled{opacity:.45;cursor:default}td.won{background:var(--sun)}.win{wid
 .lang{position:absolute;right:14px;top:14px;display:flex;padding:3px;gap:2px;border-radius:12px;background:var(--glass);box-shadow:var(--edge)}
 .lang button{min-height:44px;padding:4px 13px;font-size:14px;color:var(--ivory);background:none;border-radius:9px}.lang button[aria-pressed=true]{background:var(--ivory);color:var(--ink)}
 html[lang=ko] body{word-break:keep-all;overflow-wrap:anywhere}
-@media(max-width:900px){.lang{right:10px;top:max(10px,env(safe-area-inset-top))}.logo{margin-top:calc(58px + env(safe-area-inset-top))}}
-@media(max-height:520px){.logo{margin-top:0}}
+@media(max-width:1023px){.lang{right:10px;top:max(10px,env(safe-area-inset-top))}.logo{margin-top:calc(58px + env(safe-area-inset-top))}}
+@media(max-height:520px){.logo{margin-top:0}.logo h1{font-size:clamp(38px,8.2vw,84px)}}
